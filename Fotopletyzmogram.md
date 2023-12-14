@@ -21,9 +21,13 @@ Zapojenie je veľmi jednoduché. Štyrmi vodičmi prepojíme senzor MAX30102 s R
 ![a9462c86ff770d523d8c6fc5083603f7e32b6cfe](https://github.com/mateuskoOAMDG/fotopletysmogram/assets/148852957/acda2432-a6f6-47b2-bb33-b10f51187531)
 
 MAX30102 VCC <-> RPi 3,3V
+
 MAX30102 GND <-> Rpi GND
+
 MAX30102 SDA <-> Rpi GP4
+
 MAX30102 SCL <-> Rpi GP5
+
 ## Ovládací program pre Raspberry Pi Pico
 
 Ovládací program pre Raspberry Pi Pico je vytvorený ako sketch v Arduino IDE. V priečinku `raspberry/` je zdrojový kód sketch-u. Pred skompilovaním treba doinštalovať do Arduino IDE "dosku" (podporu pre) Raspberry Pi Pico. 
