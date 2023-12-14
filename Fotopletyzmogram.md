@@ -50,3 +50,4 @@ Krabička sa skladá z dvoch častí vrchej a spodnej. Spodná časť sa len "na
 Krabičku vytlačte na 3D tlačiarni. V priečinku `/3Dmodel` nájdete dva súbory: **raspberrypipico-max30102-top.stl** a **raspberrypipico-max30102-bottom.stl**
 
 ![obrázok](https://github.com/mateuskoOAMDG/fotopletysmogram/assets/148852957/773f79c9-50bb-4203-b50b-8db0b2ba4393)
+
