@@ -16,11 +16,14 @@ Projekt obsahuje tieto časti:
 
 ## Schéma zapojenia
 
-Zapojenie je veľmi jednoduché. Troma káblikmi prepojíme senzor MAX30102 s Raspberry Pi Pico takto:
+Zapojenie je veľmi jednoduché. Štyrmi vodičmi prepojíme senzor MAX30102 s Raspberry Pi Pico takto:
 
 ![a9462c86ff770d523d8c6fc5083603f7e32b6cfe](https://github.com/mateuskoOAMDG/fotopletysmogram/assets/148852957/acda2432-a6f6-47b2-bb33-b10f51187531)
 
-
+MAX30102 VCC <-> RPi 3,3V
+MAX30102 GND <-> Rpi GND
+MAX30102 SDA <-> Rpi GP4
+MAX30102 SCL <-> Rpi GP5
 ## Ovládací program pre Raspberry Pi Pico
 
 Ovládací program pre Raspberry Pi Pico je vytvorený ako sketch v Arduino IDE. V priečinku `raspberry/` je zdrojový kód sketch-u. Pred skompilovaním treba doinštalovať do Arduino IDE "dosku" (podporu pre) Raspberry Pi Pico. 
@@ -36,7 +39,6 @@ Na jeho spustenie musíte mať nainštalovaný v počítači. V zátvorke je ver
 * a knižnicu **pyserial** (3.5) [https://pypi.org/project/pyserial/](https://pypi.org/project/pyserial/)
 
 ![obrázok](https://github.com/mateuskoOAMDG/fotopletysmogram/assets/148852957/0e3aa2e2-7e9e-408b-a406-26f28f0b90ee)
-
 
 ## 3D model krabičky
 
