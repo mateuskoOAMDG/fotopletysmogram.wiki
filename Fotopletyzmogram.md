@@ -1,6 +1,7 @@
 # Meranie tepu srdca
 ## Popis projektu
 Tento projekt zahŕňa zhotovenie zariadenia na meranie tepu srdca pomocou zaznamenania fotopletyzmogramu, teda časového grafu intenzity odrazeného svetla od prsta. 
+![863ab29318f2a6f4ef03f3346b057152b07db50e](https://github.com/mateuskoOAMDG/fotopletysmogram/assets/148852957/f4873bf1-767a-44d4-be34-e7561a560129)
 
 Ako senzor som použil MAX30102 a mikrokontrolér Raspberry Pi Pico. Program preň je napísaný v prostredí Arduino IDE.
 Raspberry odosiela údaje zo senzora cez USB do počítača. V počítači je spustený *program* napísaný v Pythone, ktorý vykresľuje z prijatých dát  fotopletyzmogram a umožňuje z neho určiť periódu srdcovej činnosti.
@@ -16,7 +17,9 @@ Projekt obsahuje tieto časti:
 ## Schéma zapojenia
 
 Zapojenie je veľmi jednoduché. Troma káblikmi prepojíme senzor MAX30102 s Raspberry Pi Pico takto:
-bla bla bla
+
+![a9462c86ff770d523d8c6fc5083603f7e32b6cfe](https://github.com/mateuskoOAMDG/fotopletysmogram/assets/148852957/acda2432-a6f6-47b2-bb33-b10f51187531)
+
 
 ## Ovládací program pre Raspberry Pi Pico
 
@@ -31,6 +34,9 @@ Program na vizualizáciu a spracovanie dát je naprogramovaný v *Pythone* s vyu
 Na jeho spustenie musíte mať nainštalovaný v počítači. V zátvorke je verzia, pre ktorú bol program odladený.:
 * **Python** (3.10)[https://www.python.org/downloads/](https://www.python.org/downloads/)
 * a knižnicu **pyserial** (3.5) [https://pypi.org/project/pyserial/](https://pypi.org/project/pyserial/)
+
+![obrázok](https://github.com/mateuskoOAMDG/fotopletysmogram/assets/148852957/0e3aa2e2-7e9e-408b-a406-26f28f0b90ee)
+
 
 ## 3D model krabičky
 
