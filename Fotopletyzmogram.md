@@ -1,12 +1,12 @@
 # Meranie tepu srdca
 ## Popis projektu
-Tento projekt zahŕňa zhotovenie zariadenia na meranie tepu srdca pomocou zaznamenania fotopletyzmogramu, teda časového grafu intenzity odrazeného svetla od prsta. 
+Tento projekt zahŕňa zhotovenie zariadenie a softvér na meranie tepu srdca pomocou zaznamenania fotopletyzmogramu, časového grafu intenzity odrazeného svetla od prsta. 
 ![863ab29318f2a6f4ef03f3346b057152b07db50e](https://github.com/mateuskoOAMDG/fotopletysmogram/assets/148852957/f4873bf1-767a-44d4-be34-e7561a560129)
 
-Ako senzor som použil MAX30102 a mikrokontrolér Raspberry Pi Pico. Program preň je napísaný v prostredí Arduino IDE.
-Raspberry odosiela údaje zo senzora cez USB do počítača. V počítači je spustený *program* napísaný v Pythone, ktorý vykresľuje z prijatých dát  fotopletyzmogram a umožňuje z neho určiť periódu srdcovej činnosti.
+Ako senzor som použil **MAX30102** a mikrokontrolér **Raspberry Pi Pico**. Program preň je napísaný v prostredí Arduino IDE.
+Raspberry odosiela údaje zo senzora cez USB do počítača. V počítači je spustený *program* napísaný v **Pythone**, ktorý vykresľuje z prijatých dát  fotopletyzmogram a umožňuje z neho určiť periódu srdcovej činnosti.
 
-Zariadenie využívame na hodinách fyziky pri žiackom experimente v praktickom určovaní periódy a frekvencie činnosti srdca z časového diagramu - fotopletyzmogramu. 
+Zariadenie využívame na hodinách fyziky v Gymnáziu sv. Andreja v Ružomberku pri žiackom experimente v praktickom určovaní periódy a frekvencie činnosti srdca z časového diagramu - fotopletyzmogramu. 
 
 Projekt obsahuje tieto časti:
 * Schéma zapojenia senzora MAX30102 ku mikrokontroléru Raspberry Pi Pico
@@ -30,7 +30,7 @@ MAX30102 SCL <-> Rpi GP5
 
 ## Ovládací program pre Raspberry Pi Pico
 
-Ovládací program pre Raspberry Pi Pico je vytvorený ako sketch v Arduino IDE. V priečinku `raspberry/` je zdrojový kód sketch-u. Pred skompilovaním treba doinštalovať do Arduino IDE "dosku" (podporu pre) Raspberry Pi Pico. 
+Ovládací program pre Raspberry Pi Pico je vytvorený ako sketch v Arduino IDE. V priečinku `raspberry/` je zdrojový kód sketch-u. Pred skompilovaním treba nanštalovať do Arduino IDE "dosku" (podporu pre) Raspberry Pi Pico. 
 Ja som použil v tomto projekte:
 
 [https://github.com/earlephilhower/arduino-pico](https://github.com/earlephilhower/arduino-pico)
@@ -38,7 +38,7 @@ Ja som použil v tomto projekte:
 ## Program na vizualizáciu dát pre počítač
 
 Program na vizualizáciu a spracovanie dát je naprogramovaný v *Pythone* s využitím knižnice *pyserial*.
-Na jeho spustenie musíte mať nainštalovaný v počítači. V zátvorke je verzia, pre ktorú bol program odladený.:
+Na jeho spustenie musíte ich mať nainštalované v počítači. V zátvorke je verzia, pre ktorú bol program odladený.:
 * **Python** (3.10)[https://www.python.org/downloads/](https://www.python.org/downloads/)
 * a knižnicu **pyserial** (3.5) [https://pypi.org/project/pyserial/](https://pypi.org/project/pyserial/)
 
@@ -46,7 +46,7 @@ Na jeho spustenie musíte mať nainštalovaný v počítači. V zátvorke je ver
 
 ## 3D model krabičky
 
-Krabička sa skladá z dvoch častí vrchej a spodnej. Spodná časť sa len "nacvakne" na vrchnú časť, nie sú potrebné ani skrutky ani lepenie častí.
+Krabička sa skladá z dvoch častí vrchej a spodnej. Spodná časť sa len "nacvakne" na vrchnú časť, nie sú potrebné skrutky ani lepenie častí.
 Krabičku vytlačte na 3D tlačiarni. V priečinku `/3Dmodel` nájdete dva súbory: **PicoMax30100-V2-Top.stl** a **PicoMax30100-V2-Btm.stl**
 
 ![obrázok](https://github.com/mateuskoOAMDG/fotopletysmogram/assets/148852957/773f79c9-50bb-4203-b50b-8db0b2ba4393)
