@@ -51,3 +51,7 @@ Krabičku vytlačte na 3D tlačiarni. V priečinku `/3Dmodel` nájdete dva súbo
 
 ![obrázok](https://github.com/mateuskoOAMDG/fotopletysmogram/assets/148852957/773f79c9-50bb-4203-b50b-8db0b2ba4393)
 
+## Metodický materiál
+
+V priečinku `/materials` nájdete návod na praktické cvičenie z fyziky, v ktorom sa meria pulz pomocou tohoto zariadenia.
+ 
