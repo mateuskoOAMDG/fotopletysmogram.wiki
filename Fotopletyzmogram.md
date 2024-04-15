@@ -57,7 +57,11 @@ V priečinku `/materials` nájdete návod na praktické cvičenie z fyziky, v kt
  
 ## Verzia 1 ##
 Sprístupnil som **Verziu 1**
+
 Arduino skeč pre Raspberry Pi Pico: Fotopletysmogram_V1.ino
+
 Program na zber dát a vizualizáciu: MeraniePulzuSrdca (1.2.2).py
 
-Pôvodná verzia a **Verzia 1** nie sú navzájom kompatibilné. Pri použití *MeraniePulzuSrdca (1.2.2).py* je nevyhnutné do Raspberry nahrať *Fotopletysmogram_V1.ino*
+Pôvodná verzia a **Verzia 1** nie sú navzájom kompatibilné. 
+
+Pri použití *MeraniePulzuSrdca (1.2.2).py* je nevyhnutné do Raspberry nahrať *Fotopletysmogram_V1.ino*
