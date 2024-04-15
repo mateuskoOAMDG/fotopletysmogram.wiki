@@ -55,3 +55,9 @@ Krabičku vytlačte na 3D tlačiarni. V priečinku `/3Dmodel` nájdete dva súbo
 
 V priečinku `/materials` nájdete návod na praktické cvičenie z fyziky, v ktorom sa meria pulz pomocou tohoto zariadenia.
  
+## Verzia 1 ##
+Sprístupnil som **Verziu 1**
+Arduino skeč pre Raspberry Pi Pico: Fotopletysmogram_V1.ino
+Program na zber dát a vizualizáciu: MeraniePulzuSrdca (1.2.2).py
+
+Pôvodná verzia a **Verzia 1** nie sú navzájom kompatibilné. Pri použití *MeraniePulzuSrdca (1.2.2).py* je nevyhnutné do Raspberry nahrať *Fotopletysmogram_V1.ino*
